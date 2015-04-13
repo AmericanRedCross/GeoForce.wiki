@@ -97,5 +97,6 @@ Disasters filters consist of being able to filter by Disaster Type. Since there 
 
 Any filters that are chosen should be saved into the URL (preserving the state of the app).
 
-####13) 
+####13) Basemaps
+The 4th icon on the left side of the page is 'Basemaps'.  The basemaps panel shows thumbnails for different types of basemaps to choose for the map.  Clicking on one should change the basemap.
 
