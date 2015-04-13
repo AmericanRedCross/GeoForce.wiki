@@ -49,4 +49,34 @@ The layers panel has 3 tabs.  The first contains boundary layers and the ability
 The 2nd tab is labeled 'search'.  It lists a group of other layers that are available to overlay (no legend for these items currently).  Note that some of these overlays have old/bad URLs and don't display anything.  It would be helpful to know which of these layers works and which show nothing.
 The last tab is for uploaded data, which will be covered in another section.
 
+####12) Filters
+The next icon on the left side of the page is Filters.  Depending on if you are looking at the Project THEME or Disaster or Disaster Type THEMES, the filters panel will behave differently.
+The filters panel is active when Project or Disaster or Disaster Type themes are active.  For other themes, this icon should be grayed out and disabled.
 
+#####Project Filters
+When Project THEME is active, clicking the filters icon should open a panel containing lots of options.
+The first tab in the project filter panel is Sector filters.  This is a checkbox list with all of the Red Cross Sectors (Project types) listed.  Checking the boxes should alter the map to only show matching boundaries (countries, states or counties) that match the sectors that you've checked.
+
+The other tabs are Date/Status/Budget and Custom.
+(I wouldn't spend too long on these other tabs.  I don't have a good idea of what values to use to test these other filters.)
+
+#####Disaster Filters
+When Disaster or Disaster Type THEME is selected, the filters panel will look different.
+(Currently not in the dev site.  WOrking on that).
+
+Disasters filters consist of being able to filter by Disaster Type. Since there are many types, they have been categorized
+
+Any filters that are chosen should be saved into the URL (preserving the state of the app).
+
+####13) Theme
+Themes are the business data that Red Cross cares about.  It's the data being pulled out of SalesForce.com every night for display in the Mapfolio app.  Current theme choices are: Project (count), Project Risk, Project Health, Disaster, Disaster Type.
+
+Each Theme has a different color coding scheme and different properties in the details panel.
+
+#####Project
+Project theme will show a color coded map consisting of White to Green shaded areas.  The darker the green, the more projects there are in a boundary.  The bubbles contain numbers corresponding to the counts of projects within or at that area.  
+
+Projects have corresponding 'Indicators' in the details panel.  Indicators are any metric that is being tracked for a project.  # blankets or # tents distributed are examples of indicators.
+
+#####Disaster
+Disaster theme will show color coded regions on the map based on where Red Cross is about to, or is actively responding to a disaster.  Historical disasters are not show on the map, but if an area is clicked on that contains a historical disaster, it will appear in the details panel as an 'inactive' disaster.
