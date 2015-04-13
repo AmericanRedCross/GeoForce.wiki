@@ -6,6 +6,35 @@ The purpose of this document is to provide guidance to a tester when walking thr
 ### Test Site URL
 http://54.187.215.30/mapfolio/index.html#/map@-7.710992,123.244629,5(satellite,gadm0),projectHealth
 
+###Themes
+Themes are the business data that Red Cross cares about.  It's the data being pulled out of SalesForce.com every night for display in the Mapfolio app.  Current theme choices are: Project (count), Project Risk, Project Health, Disaster, Disaster Type.
+
+Each Theme has a different color coding scheme and different properties in the details panel.
+
+#####Project
+Project theme will show a color coded map consisting of White to Green shaded areas.  The darker the green, the more projects there are in a boundary.  The bubbles contain numbers corresponding to the counts of projects within or at that area.  
+
+Projects have corresponding 'Indicators' in the details panel.  Indicators are any metric that is being tracked for a project.  # blankets or # tents distributed are examples of indicators.
+
+#####Disaster
+Disaster theme will show color coded regions on the map based on where Red Cross is about to, or is actively responding to a disaster. Bubbles with numbers equate to how many disasters are being addressed at or within a particular boundary. Historical disasters are not show on the map, but if an area is clicked on that contains a historical disaster, it will appear in the details panel as an 'inactive' disaster.
+
+#####Disaster Type
+Same as Disaster theme, but the bubbles contain Standardized Icons that related to the type of disasters happening in that location. Only the first Disaster Type at a boundary is symbolized if there are multiple.
+
+##### Project Risk
+Project Risk color codes boundaries based on the risk entered into the Salesforce.com system.
+Bubbles still show project counts per boundary.
+
+Project Risk theme has associated 'Risks' that appear as the 2nd tab in the details panel.
+
+##### Project Health
+Project Health color codes boundaries based on the health of a project as entered into the Salesforce.com system.
+Bubbles still show project counts per boundary.
+
+Project Health theme has associated 'Health' items that appear as the 2nd tab in the details panel.
+
+
 ### Major Features/Expected Behavior
 ####1) Page Load - 
 Visiting the Test Site URL and entering the credentials should open the Mapfolio web application.  The URL above should open the app with a view of Indonesia and northern Australia (or so).
@@ -68,15 +97,5 @@ Disasters filters consist of being able to filter by Disaster Type. Since there 
 
 Any filters that are chosen should be saved into the URL (preserving the state of the app).
 
-####13) Theme
-Themes are the business data that Red Cross cares about.  It's the data being pulled out of SalesForce.com every night for display in the Mapfolio app.  Current theme choices are: Project (count), Project Risk, Project Health, Disaster, Disaster Type.
+####13) 
 
-Each Theme has a different color coding scheme and different properties in the details panel.
-
-#####Project
-Project theme will show a color coded map consisting of White to Green shaded areas.  The darker the green, the more projects there are in a boundary.  The bubbles contain numbers corresponding to the counts of projects within or at that area.  
-
-Projects have corresponding 'Indicators' in the details panel.  Indicators are any metric that is being tracked for a project.  # blankets or # tents distributed are examples of indicators.
-
-#####Disaster
-Disaster theme will show color coded regions on the map based on where Red Cross is about to, or is actively responding to a disaster.  Historical disasters are not show on the map, but if an area is clicked on that contains a historical disaster, it will appear in the details panel as an 'inactive' disaster.
